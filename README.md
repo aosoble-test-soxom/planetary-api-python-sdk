@@ -1,16 +1,19 @@
 # Python SDK
 
-Official SDK for Planetary API.
+Generated SDK for your API.
+
+## Build Info
+
+- Language: Python
+- Config Commit: c01e9f945e16679492792680910d29d5c691f07d
+- Generated: 2025-12-11T14:32:47.881Z
+- Generator Version: 1.0.0-mvp
 
 ## Installation
 
 Coming soon...
 
 ## Usage
-
-Coming soon...
-
-## Documentation
 
 Coming soon...
 
